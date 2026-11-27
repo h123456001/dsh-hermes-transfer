@@ -1,0 +1,4 @@
+- insert:
+    - id: local-hermes-transfer
+      name: '@local/dsh-hermes-transfer'
+      config: {}

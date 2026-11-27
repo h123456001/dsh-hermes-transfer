@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Hermes 会话迁移",
+    "description": "通过输入框 /hermes 或 Agent 工具 hermes_sessions，在 DSH 与 Nous Research Hermes Agent 之间复制会话。输入 /hermes help 查看用法；list 列出 Hermes 会话，to-hermes 把当前 DSH 会话复制到 Hermes，from-hermes <ID> 提取为当前工作区的新 DSH 会话。import-file <路径> 支持导入 Hermes JSON/JSONL 导出，export-file <路径> 生成官方 Codex 导入器可读的文件。仅迁移用户/助手文本和工具名称标记；系统提示、注入上下文、思维链、工具结果、附件二进制不迁移，不删除或覆盖源会话。相同导出在同工作区重复导入会复用副本；历史、标题或模型变化会生成新副本。不调用模型；命令需要 PATH 中的 hermes，遵循 HERMES_HOME。Agent 发起会读取 Hermes 会话列表、导入会话/文件、向 Hermes 写入副本或导出文件时遵循 DSH approval 策略；直接输入命令表示执行该操作。关闭插件会移除命令/工具，已导入会话保留。"
+  }
+}

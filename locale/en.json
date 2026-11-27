@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Hermes session transfer",
+    "description": "Copy conversations between DSH and Nous Research Hermes Agent with /hermes in the composer or the hermes_sessions agent tool. Run /hermes help for usage: list shows Hermes sessions; to-hermes copies the current DSH conversation; from-hermes <ID> creates a DSH conversation in the current workspace. import-file <path> reads Hermes JSON/JSONL exports; export-file <path> writes a Codex rollout accepted by Hermes's official importer. Transfers user/assistant text and tool-name notes. System prompts, injected context, reasoning, tool outputs and attachment bytes are omitted. Source sessions are never deleted or overwritten. Identical exports imported into the same workspace reuse their copy; changed history, titles or models create another copy. Makes no model calls. CLI actions require hermes on PATH and honor HERMES_HOME. Agent requests to list or import Hermes sessions/files, create Hermes copies, or write export files use DSH's approval policy; a direct command executes the requested operation. Disabling the plugin removes its command and tool; imported conversations remain."
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "name": "@local/dsh-hermes-transfer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Bidirectional text-only session transfer between DeepSeek Harness and Hermes Agent.",
+  "author": "h123456001",
+  "license": "UNLICENSED",
+  "homepage": "https://github.com/h123456001/dsh-hermes-transfer",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/h123456001/dsh-hermes-transfer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/h123456001/dsh-hermes-transfer/issues"
+  },
+  "keywords": ["dsh", "deepseek-harness", "hermes", "session-transfer"],
+  "engines": {
+    "dsh": "0.2.2-rc.5"
+  },
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "README.md",
+    "index.js",
+    "transfer.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg"
+  ],
+  "scripts": {
+    "test": "node test/transfer.test.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

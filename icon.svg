@@ -1,0 +1,5 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M9 7H24C26.2 7 28 8.8 28 11V22C28 24.2 26.2 26 24 26H16L10 30V26H9C6.8 26 5 24.2 5 22V11C5 8.8 6.8 7 9 7Z" fill="url(#hermes-transfer-bubble)" fill-opacity="0.9"/>
+  <path d="M11 14H23M20 11L23 14L20 17M23 21H11M14 18L11 21L14 24" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <defs><linearGradient id="hermes-transfer-bubble" x1="16.5" y1="7" x2="16.5" y2="30" gradientUnits="userSpaceOnUse"><stop stop-color="#72B5E8"/><stop offset="1" stop-color="#4F63BE"/></linearGradient></defs>
+</svg>
