@@ -1,0 +1,68 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Personal DSH plugins",
+    "zh": "个人 DSH 插件"
+  },
+  "description": {
+    "en": "Plugins published from h123456001's GitHub repositories.",
+    "zh": "由 h123456001 的 GitHub 仓库发布的插件。"
+  },
+  "metadata": {
+    "categories": {
+      "session-transfer": {
+        "title": {
+          "en": "Session transfer",
+          "zh": "会话迁移"
+        }
+      }
+    },
+    "labels": {},
+    "sortKeys": {}
+  },
+  "plugins": [
+    {
+      "name": "@local/dsh-hermes-transfer",
+      "title": {
+        "en": "Hermes session transfer",
+        "zh": "Hermes 会话迁移"
+      },
+      "description": {
+        "en": "Copy visible user/assistant conversation text between DSH and Hermes. Tool calls are notes only; system context, reasoning, tool results and attachment binaries are omitted. Import creates a cold DSH session for manual continuation.",
+        "zh": "在 DSH 与 Hermes 间复制用户/助手可见对话文本。工具调用只保留名称标记；不迁移系统上下文、思维链、工具结果或附件二进制。导入后创建冷会话，由用户手动打开继续。"
+      },
+      "icon": "icon.svg",
+      "author": "h123456001",
+      "homepage": "https://github.com/h123456001/dsh-hermes-transfer",
+      "repository": {
+        "url": "https://github.com/h123456001/dsh-hermes-transfer"
+      },
+      "metadata": {
+        "category": "session-transfer",
+        "keywords": [
+          "Hermes",
+          "DeepSeek Harness",
+          "session transfer",
+          "conversation export",
+          "JSONL"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1795809648,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/h123456001/dsh-hermes-transfer",
+            "commit": "e6fb34c06089c8e5f5fddb6f9f467e8a32a0a068"
+          },
+          "engines": {
+            "dsh": "0.2.2-rc.5"
+          }
+        }
+      ]
+    }
+  ]
+}
